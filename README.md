@@ -1,4 +1,18 @@
-## Hi there 👋
+## Hi there! Welcome 👋
+
+## About Me ✨
+- I'm a part time software developer and full time CS student at Old Dominion University.
+- I'm a fullstack developer but I enjoy working with Javascript and React the most.
+- In my free time I like to workout, read, cook, and be with friends.
+
+## My Tech Stack 🛠️
+- Javascript
+- React
+- Python
+- Java
+- Springboot
+- SQL
+- Git/Github
 
 <!--
 **chloe-agnew-odu/chloe-agnew-odu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
